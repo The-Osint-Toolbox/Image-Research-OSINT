@@ -146,6 +146,8 @@
   <p>Explore FaceOnLive’s reverse face search to find where your photos appear online.</p> 
  <li><a href="https://faceseek.online/">Faceseek</a></li> 
   <p>Search faces across the internet and social media to verify identity.</p>
+ <li><a href="https://findface.app/find-my-face-online#anonymized-example">FindFace photo verification guide</a></li>
+  <p>A free worked example for checking your own photo. Compare an original synthetic portrait with a cropped copy, verify the public source, and record results that are unverified or unavailable. FindFace offers paid searches.</p>
  <li><a href="https://github.com/GONZOsint/deepfaceui">Gonzo DeepFaceUI</a></li> 
   <p>DeepFace UI is a web application for facial recognition and analysis built with DeepFace.</p>
  <li><a href="https://azure.microsoft.com/en-au/products/cognitive-services/face/">Micorsoft Facia; Recognition</a></li>
