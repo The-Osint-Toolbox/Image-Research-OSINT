@@ -184,6 +184,7 @@
  <li><a href="https://metadataremover.ai/metadata-viewer">Metadata Viewer</a></li>
  <li><a href="https://freegpsmapcamera.com/tools/photo-location-checker">Photo Location Checker</a></li>
  <li><a href="https://29a.ch/photo-forensics/#forensic-magnifier">Photo-Forensics</a></li>
+ <li><a href="https://remove.dog/tools/metadata-inspector">RemoveDog Metadata Inspector</a> – Free browser-local EXIF, GPS, XMP, IPTC, PNG prompt chunk, and C2PA container marker inspector for JPEG, PNG, and WebP (zero upload, MIT open-source parser).</li>
  <li><a href="https://www.thexifer.net/">The Exifer</a></li>
  <li><a href="https://www.verexif.com/en/">Verexif</a></li>
  <li><a href="https://exif.osint-tool.com/">Vortimo Exif Viewer</a></li>
