@@ -166,6 +166,7 @@
 <ul>
  <li><a href="https://isitai.com/ai-image-detector/">AI-Generated Image Detector</a></li>
  <li><a href="https://huggingface.co/spaces/umm-maybe/AI-image-detector">AI Image Detector</a></li>
+ <li><a href="https://github.com/wiltodelta/raiw-source-classify">RAIW Source Classify (Offline Apache-2.0 AI Image Detector &amp; 10-Provider Attribution)</a></li>
  <li><a href="https://www.aiornot.com/">Aiornot Web - and API-based AI Image Detector</a></li>
  <li><a href="https://checkthatphoto.com/">CheckThatPhoto</a></li>
  <li><a href="https://exifdata.com/">Exif Data</a></li>
