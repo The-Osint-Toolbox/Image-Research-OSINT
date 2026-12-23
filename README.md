@@ -26,6 +26,8 @@
    <p>AI-Powered Geolocation.</p>
   <li><a href="https://images.google.com/">Google Image Search</a></li>
    <p>Link to Google's reverse image webpage.</p>
+  <li><a href="https://apify.com/getascraper/google-lens-visual-search">Google Lens Search</a></li>
+   <p>Reverse image search through Google Lens for up to 10 images per run, with visual matches, exact matches, related links and OCR text.</p>
   <li><a href="https://duplichecker.com/reverse-image-search.php">Duplichecker</a></li>
    <p>You can search for an image by uploading + with URL or typing the keyword or any word you want to explore related to images.</p>
  <li><a href="https://www.reverseimagesearch.com/">AI Reverse Image Search</a></li>
