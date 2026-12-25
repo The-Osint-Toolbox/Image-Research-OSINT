@@ -174,6 +174,7 @@
  <li><a href="https://github.com/aydinnyunus/exiflooter">Exif Looter</a></li>
  <li><a href="https://exiftool.lucasgelfond.online/">Exif Tool by Lucas Gelfond</a></li>
  <li><a href="https://exiftool.org/">Exif Tool by Phil Harvey</a></li>
+ <li><a href="https://fileverity.com/en/ai-image-detector">Fileverity — AI image and edit detection</a></li>
  <li><a href="https://fotoforensics.com/">Foto Forensics</a></li>
  <li><a href="https://imageforensic.org/">Image Forensics</a></li>
  <li><a href="https://utilshut.com/tools/image-measurement/">Image Measurement (Utilshut)</a></li>
