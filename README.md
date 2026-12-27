@@ -168,6 +168,7 @@
  <li><a href="https://huggingface.co/spaces/umm-maybe/AI-image-detector">AI Image Detector</a></li>
  <li><a href="https://www.aiornot.com/">Aiornot Web - and API-based AI Image Detector</a></li>
  <li><a href="https://checkthatphoto.com/">CheckThatPhoto</a></li>
+ <li><a href="https://deepfakecheck.io/">DeepFakeCheck</a></li>
  <li><a href="https://exifdata.com/">Exif Data</a></li>
  <li><a href="https://exifeditor.io/">Exif Editor</a></li>
  <li><a href="https://github.com/minimallyexceptional/exif-hound">EXIF Hound</a></li>
