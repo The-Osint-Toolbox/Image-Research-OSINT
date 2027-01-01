@@ -180,6 +180,7 @@
  <li><a href="https://imagewhisperer.org/">Image Whisperer</a></li>
  <li><a href="https://invid-project.eu/">Invid Project</a></li>
  <li><a href="https://isthisaigenerated.app/site/">Isthisaigenerated — free AI image checker</a></li>
+ <li><a href="https://maxintel.org/shadow-clock.html">Max Intel Shadow Clock</a></li>
  <li><a href="https://mever.iti.gr/forensics/">MeVer</a></li>
  <li><a href="https://metadataremover.ai/metadata-viewer">Metadata Viewer</a></li>
  <li><a href="https://freegpsmapcamera.com/tools/photo-location-checker">Photo Location Checker</a></li>
